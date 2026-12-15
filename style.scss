@@ -1,0 +1,599 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+:root {
+  --main-blue: #004299;
+}
+.d-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.d-flexs {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: #f5f5f5;
+  position: relative;
+  .main-container {
+    width: 93%;
+    height: 100%;
+    position: relative;
+
+    //   <!-- -----nav-start----- -->
+    .navbar {
+      width: 100%;
+      height: 65px;
+      padding-top: 10px;
+      padding-right: 5px;
+      padding-right: 20px;
+      background-color: #f5f5f5;
+      position: fixed;
+      z-index: 100;
+
+      .logo-box {
+        gap: 12px;
+        .profile {
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+          background-color: #d5e6f6;
+          font-family: bold;
+          font-size: 18px;
+          color: #37648b;
+        }
+        .img {
+          width: 120px;
+          height: auto;
+          img {
+            width: 100%;
+            height: 100%;
+          }
+        }
+      }
+      .icon {
+        gap: 15px;
+        position: relative;
+        i {
+          font-weight: bold;
+          font-size: 20px;
+        }
+        .notification {
+          width: 10px;
+          height: 10px;
+          background-color: #e22e3a;
+          border-radius: 50%;
+          position: absolute;
+          top: -2px;
+          right: 0;
+        }
+      }
+    }
+    //   <!-- -----nav-end----- -->
+    // <-----search-section-start-----
+    .search-bar {
+      width: 100%;
+      height: auto;
+      background-color: #f5f5f5;
+      border-radius: 20px;
+      padding: 20px 10px;
+      margin-top: 70px;
+      position: relative;
+      input {
+        width: 100%;
+        height: 45px;
+        border: none;
+        outline: none;
+        border-radius: 20px;
+        padding-left: 50px;
+        background-color: #ebebeb;
+        font-weight: 500;
+      }
+      .search-icon {
+        position: absolute;
+        top: 32px;
+        left: 25px;
+        font-size: 18px;
+      }
+    }
+    //  <-----search-section-end-----
+    //  <!-- -----hero-start----- -->
+    .hero-sect {
+      // margin-top: 70px;
+      swiper-container {
+        width: auto;
+        height: 120px;
+      }
+
+      swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        background: #444;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+    //  <!-- -----hero-end----- -->
+    //    <!-- -----my-upi-section-start----- -->
+    .upi-sect {
+      width: 100%;
+      height: auto;
+      background-color: white;
+      border-radius: 20px;
+      padding: 20px 10px;
+      .heading {
+        font-size: 20px;
+      }
+      .service {
+        width: 100%;
+        height: 100px;
+        margin-top: 20px;
+        .service-box {
+          width: 25%;
+          height: 100%;
+          flex-direction: column;
+          gap: 5px;
+          gap: 10px;
+          text-align: center;
+          .icon {
+            width: 55px;
+            height: 55px;
+            background-color: var(--main-blue);
+            border-radius: 50%;
+            i {
+              color: white;
+              font-size: 28px;
+            }
+          }
+          .tittle {
+            font-size: 11px;
+            font-weight: 600;
+          }
+        }
+      }
+    }
+    //    <!-- -----my-upi-section-end----- -->
+    // -----recharge&bill-start-----
+    .bills-recharge {
+      margin-top: 10px;
+      width: 100%;
+      height: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      position: relative;
+      .view-all {
+        position: absolute;
+        top: 22px;
+        right: 10px;
+        gap: 7px;
+        font-size: 14px;
+        font-weight: 550;
+
+        a {
+          text-decoration: none;
+          color: #1977d9;
+        }
+        i {
+          color: #1977d9;
+        }
+      }
+      swiper-container {
+        width: 100%;
+        height: auto;
+        padding: 0 5px;
+        swiper-slide {
+          text-align: center;
+          font-size: 18px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          .slide-card {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            .icon {
+              img {
+                width: 37px;
+                height: auto;
+              }
+            }
+            .text {
+              font-size: 11px;
+              font-weight: 600;
+            }
+          }
+        }
+      }
+    }
+    // -----recharge&bill-end-----
+    // -----recharge-plan-details-start-----
+    .plan-details {
+      width: 100%;
+      height: 60px;
+      background-color: white;
+      border-radius: 20px;
+      margin-top: 20px;
+      padding: 0 10px;
+      .sim-details {
+        gap: 15px;
+        .sim-logo {
+          img {
+            width: 33px;
+            height: 33px;
+            border-radius: 50%;
+          }
+        }
+        .user-details {
+          display: flex;
+          flex-direction: column;
+          gap: 3px;
+          h1 {
+            font-size: 13px;
+          }
+          p {
+            font-size: 11px;
+            color: red;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+          }
+        }
+      }
+      .recharge-button {
+        button {
+          border: none;
+          border-radius: 20px;
+          color: #1876d6;
+          background-color: #cff0f7;
+          padding: 5px 10px;
+          font-size: 11px;
+          font-weight: 600;
+        }
+      }
+    }
+    //  -----recharge-plan-details-end-----
+    //-----cash-back-offer-start-----
+    .cash-back-section {
+      width: 100%;
+      height: auto;
+      background-color: #cff0f7;
+      border-radius: 20px;
+      margin-top: 10px;
+      padding: 8px 10px;
+      .cash-back-img {
+        img {
+          width: 45px;
+          height: 45px;
+        }
+      }
+      .offer-details {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        h1 {
+          font-size: 17px;
+        }
+        p {
+          font-size: 13px;
+          font-weight: 500;
+        }
+      }
+      .icon {
+        i {
+          font-size: 22px;
+        }
+      }
+    }
+    //-----cash-back-offer-end-----
+    // -----services-start-----
+    .services {
+      width: 100%;
+      height: auto;
+      margin-top: 10px;
+      gap: 10px;
+
+      .left {
+        width: 50%;
+        height: 100%;
+        border-radius: 20px;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 25px;
+        padding: 20px;
+        .img {
+          img {
+            width: 28px;
+            height: 28px;
+          }
+        }
+        .text {
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+          h1 {
+            font-size: 14px;
+            font-weight: 550;
+          }
+          p {
+            font-size: 11px;
+          }
+        }
+      }
+      .right {
+        width: 50%;
+        height: 100%;
+        flex-direction: column;
+        gap: 15px;
+        .top {
+          width: 100%;
+          height: 50%;
+          border-radius: 20px;
+          background-color: white;
+          gap: 10px;
+          padding: 15px 0;
+          .img {
+            img {
+              width: auto;
+              height: 15px;
+            }
+          }
+          h1 {
+            font-size: 14px;
+            font-weight: 550;
+          }
+        }
+        .bottom {
+          width: 100%;
+          height: 50%;
+          border-radius: 20px;
+          background-color: white;
+          gap: 20px;
+          padding: 20px 0;
+          .img {
+            img {
+              width: auto;
+              height: 23px;
+            }
+          }
+          h1 {
+            font-size: 14px;
+            font-weight: 550;
+          }
+        }
+      }
+    }
+    // -----services-end-----
+    // -----reffer-section-start-----
+    .reffer-sect {
+      width: 100%;
+      height: auto;
+      gap: 15px;
+      margin-top: 15px;
+
+      .reffer-win {
+        width: 50%;
+        height: 100%;
+        border-radius: 20px;
+        background-color: white;
+        gap: 7px;
+        padding: 8px 5px;
+        img {
+          width: auto;
+          height: 25px;
+        }
+        p {
+          font-size: 11px;
+          font-weight: 500;
+        }
+      }
+    }
+    //  -----reffer-section-end-----
+
+    // -----travel-booking-section-start-----
+    .travel-sect {
+      width: 100%;
+      margin-top: 20px;
+      height: auto;
+      padding: 20px 10px;
+      .travel-container {
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        font-size: 18px;
+        padding: 0 13px;
+        margin-top: 30px;
+        .card {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+          .icon {
+            img {
+              width: 25px;
+              height: auto;
+            }
+            .aeroplane {
+              width: 45px;
+              height: auto;
+            }
+          }
+          .text {
+            font-size: 11px;
+            font-weight: 600;
+          }
+        }
+      }
+      .reffer-sect {
+        .reffer-win {
+          background-color: #f5f5f5;
+          gap: 10px;
+          padding: 4.5px 6px;
+        }
+      }
+    }
+    // -----travel-booking-section-end-----
+
+    // -----financial-services-start-----
+    .fanincial-services {
+      width: 100%;
+      height: auto;
+      position: relative;
+      .view-all {
+        position: absolute;
+        top: 22px;
+        right: 10px;
+        gap: 7px;
+        font-size: 14px;
+        font-weight: 550;
+
+        a {
+          text-decoration: none;
+          color: #1977d9;
+        }
+        i {
+          color: #1977d9;
+        }
+      }
+      .financial-container {
+        width: 100%;
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        column-gap: 15px;
+        row-gap: 30px;
+        .card {
+          height: auto;
+          .icon {
+            img {
+              width: 32px;
+              height: auto;
+            }
+          }
+          .text {
+            font-size: 11px;
+            font-weight: 600;
+          }
+        }
+      }
+    }
+
+    //  -----financial-services-end-----
+
+    // -----all-services-start-----
+    .all-services {
+      .travel-container {
+        .card {
+          .cashback2 {
+            img {
+              width: 38px;
+              height: auto;
+            }
+          }
+        }
+      }
+    }
+    // -----all-services-end-----
+    // -----Promoted-bank-section-start-----
+    .bank {
+      .travel-container {
+         .card {
+          height: auto;
+          .icon {
+            img {
+              width: 40px;
+              height: auto;
+            }
+          }
+          .text {
+            font-size: 11px;
+            font-weight: 550;
+            line-height: 1.5;
+          }
+        }
+      }
+    }
+    // -----Promoted-bank-section-end-----
+    // -----reffer-win-start-----
+    .reffer-win {
+      width: 100%;
+      height: auto;
+      padding-top: 100px;
+      padding-bottom: 100px;
+      position: relative;
+      .container{
+        width: 70%;
+        height: 80px;
+        background-color: white;
+        border-radius: 10px;
+        flex-direction: column;
+        gap: 7px;
+        .img{
+          height: 70px;
+          width: auto;
+          position: absolute;
+          top: 34px;
+          left: 100px;
+          img{
+            width: 100%;
+            height: 100%;
+          }
+        }
+        h1{
+          font-size: 18px;
+        }
+        p{
+          font-size: 13px;
+        }
+      }
+    }
+    // -----reffer-win-end-----
+  }
+  //  <!-- -----scan-QR-button----- -->
+  .wrapper {
+    width: 160px;
+    height: 50px;
+    background: linear-gradient(
+      180deg,
+      rgba(18, 103, 193, 1) 0%,
+      rgba(9, 59, 110, 1) 54%,
+      rgba(4, 25, 46, 1) 100%
+    );
+    border: 2px solid #18aefa;
+    border-radius: 25px;
+    position: fixed;
+    bottom: 25px;
+    left: 105px;
+    z-index: 20;
+    gap: 10px;
+    .icon {
+      color: white;
+      font-size: 25px;
+    }
+    .text {
+      color: white;
+      font-size: 20px;
+      font-weight: 500;
+    }
+  }
+  //  <!-- -----scan-QR-button----- -->
+}
